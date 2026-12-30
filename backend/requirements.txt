@@ -1,0 +1,10 @@
+fastapi>=0.100.0
+uvicorn>=0.22.0
+sqlmodel>=0.0.14
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+pyjwt>=2.8.0
+cryptography>=41.0.0
+requests>=2.31.0
+mangum>=0.17.0
+python-dotenv>=1.0.0
